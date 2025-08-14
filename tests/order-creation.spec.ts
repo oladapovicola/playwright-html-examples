@@ -33,7 +33,7 @@ test('button enabled once values are inputted', async ({ page }) => {
 
 });
 
-test.only('OK pop-up appears once place order button clicked', async ({ page }) => {
+test('OK pop-up appears once place order button clicked', async ({ page }) => {
     // no action required
     // step 1.  fill username
     // data-testId= username
